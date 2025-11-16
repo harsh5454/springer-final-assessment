@@ -1,0 +1,21 @@
+Final rows: 0
+
+Columns and stats:
+user_id: dtype=object, nulls=0, distinct=0
+name: dtype=object, nulls=0, distinct=0
+phone_number: dtype=object, nulls=0, distinct=0
+referral_at: dtype=datetime64[ns, UTC], nulls=0, distinct=0
+referral_id: dtype=datetime64[ns], nulls=0, distinct=0
+referee_name: dtype=object, nulls=0, distinct=0
+referee_phone: dtype=object, nulls=0, distinct=0
+referral_reward_id: dtype=datetime64[ns], nulls=0, distinct=0
+referral_source: dtype=datetime64[ns], nulls=0, distinct=0
+referrer_id: dtype=object, nulls=0, distinct=0
+transaction_id: dtype=object, nulls=0, distinct=0
+updated_at: dtype=datetime64[ns, UTC], nulls=0, distinct=0
+user_referral_status_id: dtype=datetime64[ns], nulls=0, distinct=0
+transaction_status: dtype=datetime64[ns], nulls=0, distinct=0
+transaction_at: dtype=datetime64[ns, UTC], nulls=0, distinct=0
+transaction_location: dtype=datetime64[ns], nulls=0, distinct=0
+timezone_transaction: dtype=datetime64[ns], nulls=0, distinct=0
+transaction_type: dtype=object, nulls=0, distinct=0
